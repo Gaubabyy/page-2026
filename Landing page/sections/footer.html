@@ -1,0 +1,37 @@
+<!-- Footer -->
+<script>
+  (function () {
+    if (window.top !== window.self) return;
+    const indexPath = window.location.pathname.replace(/\/sections\/[^/]+$/, '/index.html');
+    window.location.replace(indexPath);
+  })();
+</script>
+<footer class="py-12" style="background: #E8E0D8; border-top: 1px solid rgba(232,121,35,0.1);">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <img src="images/logohub.png" alt="Logo" class="w-10 h-10 object-contain" />
+        <div>
+          <div class="font-heading font-bold" style="color: #2D2416;">Inclusive </div>
+          <div class="text-xs" style="color: #7A6F66;">Design Hub Tây Bắc</div>
+        </div>
+      </div>
+
+      <div class="text-xs text-center" style="color: #7A6F66;">
+        © 2026 Inclusive Design Hub. Cố vấn bởi Kisstartup. Tất cả quyền được bảo lưu.
+      </div>
+
+      <div class="flex items-center gap-4">
+        <a href="https://www.facebook.com/profile.php?id=61576530972645&notif_id=1774955623381579&notif_t=follower_invite_accept&ref=notif" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-110" style="background: rgba(232,121,35,0.1);" aria-label="Facebook">
+          <i data-lucide="facebook" class="w-5 h-5" style="color: #E87923;"></i>
+        </a>
+        <a href="tel:0862344124" class="w-10 h-10 rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-110" style="background: rgba(232,121,35,0.1);" aria-label="Phone">
+          <i data-lucide="phone" class="w-5 h-5" style="color: #E87923;"></i>
+        </a>
+        <a href="mailto:hung21102004@gmail.com" class="w-10 h-10 rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-110" style="background: rgba(232,121,35,0.1);" aria-label="Mail">
+          <i data-lucide="mail" class="w-5 h-5" style="color: #E87923;"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>

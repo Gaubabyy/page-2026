@@ -1,0 +1,94 @@
+<!-- Hero Section -->
+<script>
+  (function () {
+    // If a section partial is opened directly, redirect to the full page.
+    if (window.top !== window.self) return;
+    const indexPath = window.location.pathname.replace(/\/sections\/[^/]+$/, '/index.html');
+    window.location.replace(indexPath + '#hero');
+  })();
+</script>
+<section id="hero" class="relative overflow-x-hidden overflow-y-visible pt-24 sm:pt-28" style="min-height: 100%; display: flex; align-items: center;">
+  <!-- Background decorations -->
+  <div class="absolute inset-0 ethnic-pattern"></div>
+  <div class="float-decor w-16 h-16 top-20 right-10 opacity-30" style="animation-duration: 25s;"></div>
+  <div class="float-decor w-24 h-24 bottom-20 left-8 opacity-20" style="animation-duration: 30s; animation-direction: reverse;"></div>
+  <div class="float-decor w-10 h-10 top-40 left-1/4 opacity-25" style="animation-duration: 18s;"></div>
+
+  <!-- Large gradient orb -->
+  <div class="absolute top-0 right-0 w-96 h-96 rounded-full opacity-5" style="background: radial-gradient(circle, #E87923, transparent 70%); filter: blur(60px);"></div>
+  <div class="absolute bottom-0 left-0 w-80 h-80 rounded-full opacity-4" style="background: radial-gradient(circle, #1a6b4a, transparent 70%); filter: blur(50px);"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 sm:py-0 w-full">
+    <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+      <!-- Left content -->
+      <div class="flex-1 text-center lg:text-left">
+        <div class="anim-float-up delay-1">
+          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs sm:text-sm font-medium mb-6" style="background: rgba(232,121,35,0.1); color: #E87923; border: 1px solid rgba(232,121,35,0.3);">
+            <span class="w-2 h-2 rounded-full animate-pulse" style="background: #E87923;"></span>
+            Đang triển khai tại Sơn La &amp; Tây Bắc
+          </span>
+        </div>
+
+        <h1 class="font-heading font-black text-5xl sm:text-6xl lg:text-8xl leading-none mb-4 anim-float-up delay-2" id="hero-title">
+          <span class="shimmer-text">Inclusive</span>
+        </h1>
+
+        <p class="text-xl sm:text-2xl lg:text-3xl font-light mb-6 anim-float-up delay-3" style="color: #7A6F66;" id="hero-subtitle">Design Hub Tây Bắc</p>
+        <div class="diamond-border w-32 mx-auto lg:mx-0 mb-6 anim-float-up delay-4"></div>
+
+        <p class="text-base sm:text-lg leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0 anim-float-up delay-5" style="color: #6B6260;" id="hero-desc">Nâng tầm thương hiệu phụ nữ Tây Bắc bằng sức mạnh thiết kế đồ họa và mạng xã hội. Logo, bao bì, tem nhãn, biển hiệu — tất cả trong một giải pháp chi phí siêu tiết kiệm.</p>
+
+        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start anim-float-up delay-6">
+          <a href="#contact" class="cta-btn inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full font-bold text-lg" style="background: linear-gradient(135deg, #E87923, #d06a1a); color: #F5F1ED;" id="hero-cta">
+            <i data-lucide="rocket" class="w-5 h-5"></i>
+            <span>Liên hệ ngay</span>
+          </a>
+          <a href="#services" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 hover:scale-105" style="border: 2px solid rgba(232,121,35,0.4); color: #E87923;">
+            <span>Khám phá dịch vụ</span>
+            <i data-lucide="arrow-down" class="w-5 h-5"></i>
+          </a>
+        </div>
+
+        <!-- Quick stats row -->
+        <div class="flex flex-wrap gap-6 sm:gap-10 mt-10 justify-center lg:justify-start anim-float-up delay-7">
+          <div>
+            <div class="text-2xl sm:text-3xl font-black" style="color: #E87923;">10+</div>
+            <div class="text-xs sm:text-sm" style="color: #7A6F66;">Doanh nghiệp hỗ trợ</div>
+          </div>
+          <div style="width: 1px; background: rgba(232,121,35,0.2);"></div>
+          <div>
+            <div class="text-2xl sm:text-3xl font-black" style="color: #E87923;">100%</div>
+            <div class="text-xs sm:text-sm" style="color: #7A6F66;">Sản phẩm thực tế</div>
+          </div>
+          <div style="width: 1px; background: rgba(232,121,35,0.2);"></div>
+          <div>
+            <div class="text-2xl sm:text-3xl font-black" style="color: #E87923;">∞</div>
+            <div class="text-xs sm:text-sm" style="color: #7A6F66;">Bản sắc Tây Bắc</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right visual - Decorative logo showcase -->
+      <div class="flex-1 relative anim-scale-in delay-4">
+        <div class="relative w-72 h-72 sm:w-96 sm:h-96 mx-auto">
+          <!-- Rotating border -->
+          <div class="absolute inset-0 rounded-3xl" style="border: 2px dashed rgba(232,121,35,0.3); animation: rotate-slow 30s linear infinite;"></div>
+
+          <!-- Central showcase -->
+          <div class="absolute inset-4 rounded-2xl flex flex-col items-center justify-center gap-4 p-6" style="background: linear-gradient(135deg, rgba(232,121,35,0.06), rgba(26,107,74,0.06)); border: 1px solid rgba(232,121,35,0.15); backdrop-filter: blur(10px);">
+            <img src="images/logohub.png" alt="Logo" class="w-24 h-24 sm:w-32 sm:h-32 object-contain mb-2" />
+
+            <div class="text-center">
+              <div class="font-heading font-bold text-lg sm:text-xl" style="color: #E87923;">Thiết kế bản sắc</div>
+              <div class="text-xs sm:text-sm mt-1" style="color: #7A6F66;">Logo • Bao bì • Tem nhãn • Biển hiệu</div>
+            </div>
+
+            <div class="absolute -top-3 -right-3 px-3 py-1.5 rounded-lg text-xs font-bold" style="background: #E87923; color: #F5F1ED; animation: wave 3s ease-in-out infinite;">Logo ✦</div>
+            <div class="absolute -bottom-3 -left-3 px-3 py-1.5 rounded-lg text-xs font-bold" style="background: #1a6b4a; color: #F5F1ED; animation: wave 3s ease-in-out infinite 0.5s;">Bao bì ✦</div>
+            <div class="absolute top-1/2 -right-6 px-3 py-1.5 rounded-lg text-xs font-bold" style="background: #FFD700; color: #2D2416; animation: wave 3s ease-in-out infinite 1s;">Tem nhãn</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

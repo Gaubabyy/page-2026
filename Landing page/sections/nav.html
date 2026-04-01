@@ -1,0 +1,41 @@
+<!-- Navigation -->
+<script>
+  (function () {
+    if (window.top !== window.self) return;
+    const indexPath = window.location.pathname.replace(/\/sections\/[^/]+$/, '/index.html');
+    window.location.replace(indexPath + '#hero');
+  })();
+</script>
+<nav class="fixed top-0 left-0 w-full z-50 transition-all duration-500" id="main-nav" style="background: rgba(245,241,237,0.95); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(232,121,35,0.15);">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16 sm:h-20">
+      <a href="#hero" class="flex items-center gap-3 group">
+        <img src="images/logohub.png" alt="Logo" class="w-10 h-10 sm:w-12 sm:h-12 object-contain transition-all duration-300 group-hover:scale-110" />
+        <span class="font-heading font-bold text-lg sm:text-xl hidden sm:block" style="color: #2D2416;" id="nav-title">Inclusive Design Hub</span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#services" class="nav-link text-sm font-medium" style="color: #7A6F66;">Dịch vụ</a>
+        <a href="#why-us" class="nav-link text-sm font-medium" style="color: #7A6F66;">Tại sao chọn chúng tôi</a>
+        <a href="#impact" class="nav-link text-sm font-medium" style="color: #7A6F66;">Tác động</a>
+        <a href="#testimonials" class="nav-link text-sm font-medium" style="color: #7A6F66;">Khách hàng</a>
+        <a href="#contact" class="px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 hover:scale-105" style="background: #E87923; color: #F5F1ED;" id="nav-cta">Liên hệ ngay</a>
+      </div>
+
+      <button class="md:hidden p-2" onclick="toggleMobileMenu()" aria-label="Menu">
+        <i data-lucide="menu" style="color: #2D2416;" class="w-6 h-6"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="md:hidden hidden" style="background: rgba(245,241,237,0.98); border-top: 1px solid rgba(232,121,35,0.15);">
+    <div class="px-6 py-4 flex flex-col gap-4">
+      <a href="#services" onclick="closeMobileMenu()" class="text-base font-medium py-2" style="color: #7A6F66;">Dịch vụ</a>
+      <a href="#why-us" onclick="closeMobileMenu()" class="text-base font-medium py-2" style="color: #7A6F66;">Tại sao chọn chúng tôi</a>
+      <a href="#impact" onclick="closeMobileMenu()" class="text-base font-medium py-2" style="color: #7A6F66;">Tác động</a>
+      <a href="#testimonials" onclick="closeMobileMenu()" class="text-base font-medium py-2" style="color: #7A6F66;">Khách hàng</a>
+      <a href="#contact" onclick="closeMobileMenu()" class="px-5 py-2.5 rounded-full text-sm font-semibold text-center" style="background: #E87923; color: #F5F1ED;">Liên hệ ngay</a>
+    </div>
+  </div>
+</nav>

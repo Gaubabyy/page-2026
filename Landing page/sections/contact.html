@@ -1,0 +1,68 @@
+<!-- Contact Section -->
+<script>
+  (function () {
+    if (window.top !== window.self) return;
+    const indexPath = window.location.pathname.replace(/\/sections\/[^/]+$/, '/index.html');
+    window.location.replace(indexPath + '#contact');
+  })();
+</script>
+<section id="contact" class="relative py-20 sm:py-28" style="background: linear-gradient(180deg, #EBE5DF, #F5F1ED);">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12 reveal">
+      <span class="inline-block px-4 py-1.5 rounded-full text-xs font-semibold mb-4" style="background: rgba(232,121,35,0.15); color: #E87923;">BẮT ĐẦU NGAY</span>
+      <h2 class="font-heading font-black text-3xl sm:text-4xl lg:text-5xl mb-4" style="color: #2D2416;">Liên hệ với DX-HUB</h2>
+      <p class="text-base sm:text-lg max-w-2xl mx-auto" style="color: #7A6F66;">Hãy để chúng tôi giúp nâng tầm thương hiệu của bạn. Tư vấn miễn phí!</p>
+    </div>
+
+    <div class="reveal rounded-2xl p-8 sm:p-10" style="background: rgba(232,121,35,0.05); border: 1px solid rgba(232,121,35,0.15);">
+      <form id="contact-form" action="https://formsubmit.co/hung21102004@gmail.com" method="POST" class="space-y-6">
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_subject" value="[Inclusive Design Hub] Có khách hàng mới yêu cầu tư vấn!" />
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div>
+            <label for="name" class="block text-sm font-medium mb-2" style="color: #7A6F66;">Họ và tên</label>
+            <input type="text" id="name" name="Họ và tên" placeholder="Nguyễn Văn A" class="w-full px-4 py-3 rounded-xl text-sm focus:outline-none transition-all duration-300" style="background: rgba(45,36,22,0.05); border: 1px solid rgba(232,121,35,0.2); color: #2D2416;" onfocus="this.style.borderColor='#E87923'" onblur="this.style.borderColor='rgba(232,121,35,0.2)'" required />
+          </div>
+
+          <div>
+            <label for="phone" class="block text-sm font-medium mb-2" style="color: #7A6F66;">Số điện thoại</label>
+            <input type="tel" id="phone" name="Số điện thoại" placeholder="0xxx xxx xxx" class="w-full px-4 py-3 rounded-xl text-sm focus:outline-none transition-all duration-300" style="background: rgba(45,36,22,0.05); border: 1px solid rgba(232,121,35,0.2); color: #2D2416;" onfocus="this.style.borderColor='#E87923'" onblur="this.style.borderColor='rgba(232,121,35,0.2)'" required />
+          </div>
+        </div>
+
+        <div>
+          <label for="service" class="block text-sm font-medium mb-2" style="color: #7A6F66;">Dịch vụ quan tâm</label>
+          <select id="service" name="Dịch vụ quan tâm" class="w-full px-4 py-3 rounded-xl text-sm focus:outline-none transition-all duration-300" style="background: rgba(45,36,22,0.05); border: 1px solid rgba(232,121,35,0.2); color: #2D2416;" required>
+            <option value="">Chọn dịch vụ</option>
+            <option value="logo">Thiết kế Logo</option>
+            <option value="packaging">Thiết kế Bao bì</option>
+            <option value="label">Tem nhãn sản phẩm</option>
+            <option value="signage">Biển hiệu cửa hàng</option>
+            <option value="digital">Kênh bán hàng trực tuyến</option>
+            <option value="full">Trọn gói nhận diện thương hiệu</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="message" class="block text-sm font-medium mb-2" style="color: #7A6F66;">Mô tả nhu cầu</label>
+          <textarea id="message" name="Mô tả nhu cầu" rows="4" placeholder="Mô tả sản phẩm và nhu cầu thiết kế của bạn..." class="w-full px-4 py-3 rounded-xl text-sm focus:outline-none transition-all duration-300 resize-none" style="background: rgba(45,36,22,0.05); border: 1px solid rgba(232,121,35,0.2); color: #2D2416;" onfocus="this.style.borderColor='#E87923'" onblur="this.style.borderColor='rgba(232,121,35,0.2)'"></textarea>
+        </div>
+
+        <button type="submit" class="cta-btn w-full py-4 rounded-xl font-bold text-lg flex items-center justify-center gap-2 transition-all duration-300" style="background: linear-gradient(135deg, #E87923, #d06a1a); color: #F5F1ED;" id="submit-btn">
+          <i data-lucide="send" class="w-5 h-5"></i>
+          <span>Gửi yêu cầu tư vấn</span>
+        </button>
+      </form>
+
+      <div id="form-success" class="hidden text-center py-8">
+        <div class="w-16 h-16 rounded-full mx-auto mb-4 flex items-center justify-center" style="background: rgba(26,107,74,0.2);">
+          <i data-lucide="check-circle" class="w-8 h-8" style="color: #1a6b4a;"></i>
+        </div>
+        <h3 class="font-heading font-bold text-xl mb-2" style="color: #2D2416;">Cảm ơn bạn!</h3>
+        <p class="text-sm" style="color: #7A6F66;">Chúng tôi sẽ liên hệ lại trong thời gian sớm nhất.</p>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,21 @@
+<!-- Kisstartup mention -->
+<script>
+  (function () {
+    if (window.top !== window.self) return;
+    const indexPath = window.location.pathname.replace(/\/sections\/[^/]+$/, '/index.html');
+    window.location.replace(indexPath);
+  })();
+</script>
+<section class="relative py-16" style="background: #F5F1ED;">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal rounded-2xl p-8 flex flex-col sm:flex-row items-center gap-6 text-center sm:text-left" style="background: linear-gradient(135deg, rgba(232,121,35,0.06), rgba(139,92,246,0.06)); border: 1px solid rgba(232,121,35,0.1);">
+      <div class="w-16 h-16 rounded-xl flex items-center justify-center shrink-0" style="background: linear-gradient(135deg, #E87923, #8B5CF6);">
+        <i data-lucide="award" class="w-8 h-8" style="color: #F5F1ED;"></i>
+      </div>
+      <div>
+        <h3 class="font-heading font-bold text-lg mb-1" style="color: #2D2416;">Dưới sự cố vấn của Kisstartup</h3>
+        <p class="text-sm" style="color: #7A6F66;">Dự án được triển khai và phát triển dưới sự cố vấn chuyên nghiệp từ hệ sinh thái khởi nghiệp Kisstartup</p>
+      </div>
+    </div>
+  </div>
+</section>

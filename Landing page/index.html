@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inclusive Design Hub | Nâng tầm thương hiệu phụ nữ Tây Bắc</title>
+
+    <link rel="icon" href="images/logohub.png" type="image/png" />
+
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+
+    <script src="/_sdk/element_sdk.js"></script>
+    <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet" />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              heading: ['Playfair Display', 'serif'],
+              body: ['Be Vietnam Pro', 'sans-serif']
+            }
+          }
+        }
+      };
+    </script>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="main.js" defer></script>
+  </head>
+
+  <body class="h-full font-body" style="background-color: #F5F1ED; color: #2D2416;">
+    <div class="app-root scroll-smooth" id="app-root">
+      <div data-include="sections/nav.html"></div>
+      <div data-include="sections/hero.html"></div>
+      <div data-include="sections/services.html"></div>
+      <div data-include="sections/why-us.html"></div>
+      <div data-include="sections/impact.html"></div>
+      <div data-include="sections/portfolio.html"></div>
+      <div data-include="sections/testimonials.html"></div>
+      <div data-include="sections/process.html"></div>
+      <div data-include="sections/kisstartup.html"></div>
+      <div data-include="sections/contact.html"></div>
+      <div data-include="sections/footer.html"></div>
+    </div>
+  </body>
+</html>

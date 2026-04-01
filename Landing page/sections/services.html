@@ -1,0 +1,91 @@
+<!-- Services Section -->
+<script>
+  (function () {
+    if (window.top !== window.self) return;
+    const indexPath = window.location.pathname.replace(/\/sections\/[^/]+$/, '/index.html');
+    window.location.replace(indexPath + '#services');
+  })();
+</script>
+<section id="services" class="relative py-20 sm:py-28" style="background: linear-gradient(180deg, #F5F1ED, #EBE5DF);">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 reveal">
+      <span class="inline-block px-4 py-1.5 rounded-full text-xs font-semibold mb-4" style="background: rgba(232,121,35,0.1); color: #E87923;">DỊCH VỤ CỐT LÕI</span>
+      <h2 class="font-heading font-black text-3xl sm:text-4xl lg:text-5xl mb-4" style="color: #2D2416;" id="services-title">Giải pháp nhận diện thương hiệu</h2>
+      <p class="text-base sm:text-lg max-w-2xl mx-auto" style="color: #7A6F66;">Bộ nhận diện thương hiệu số hoàn chỉnh, mang đậm bản sắc dân tộc Tây Bắc</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Logo -->
+      <div class="service-card reveal rounded-2xl p-6 sm:p-8 text-center group cursor-pointer" style="background: linear-gradient(135deg, rgba(232,121,35,0.08), rgba(232,121,35,0.02)); border: 1px solid rgba(232,121,35,0.15);">
+        <div class="w-16 h-16 rounded-xl mx-auto mb-5 flex items-center justify-center transition-all duration-300 group-hover:scale-110" style="background: linear-gradient(135deg, #E87923, #d06a1a);">
+          <i data-lucide="palette" class="w-8 h-8" style="color: #F5F1ED;"></i>
+        </div>
+        <h3 class="font-heading font-bold text-xl mb-3" style="color: #2D2416;">Thiết kế Logo</h3>
+        <p class="text-sm leading-relaxed" style="color: #7A6F66;">Logo kết hợp họa tiết truyền thống với phong cách hiện đại — độc đáo, chuyên nghiệp, dễ nhớ và bán được</p>
+        <div class="mt-4 w-full h-px" style="background: linear-gradient(90deg, transparent, rgba(232,121,35,0.3), transparent);"></div>
+        <div class="mt-4 flex flex-wrap gap-2 justify-center">
+          <span class="px-2 py-1 rounded text-xs" style="background: rgba(232,121,35,0.1); color: #E87923;">Họa tiết dân tộc</span>
+          <span class="px-2 py-1 rounded text-xs" style="background: rgba(232,121,35,0.1); color: #E87923;">Vector</span>
+        </div>
+      </div>
+
+      <!-- Bao bì -->
+      <div class="service-card reveal rounded-2xl p-6 sm:p-8 text-center group cursor-pointer" style="background: linear-gradient(135deg, rgba(26,107,74,0.08), rgba(26,107,74,0.02)); border: 1px solid rgba(26,107,74,0.15);">
+        <div class="w-16 h-16 rounded-xl mx-auto mb-5 flex items-center justify-center transition-all duration-300 group-hover:scale-110" style="background: linear-gradient(135deg, #1a6b4a, #14533b);">
+          <i data-lucide="package" class="w-8 h-8" style="color: #F5F1ED;"></i>
+        </div>
+        <h3 class="font-heading font-bold text-xl mb-3" style="color: #2D2416;">Thiết kế Bao bì</h3>
+        <p class="text-sm leading-relaxed" style="color: #7A6F66;">Bao bì nông sản chuẩn thương mại, tăng sức cạnh tranh, chống bị ép giá</p>
+        <div class="mt-4 w-full h-px" style="background: linear-gradient(90deg, transparent, rgba(26,107,74,0.3), transparent);"></div>
+        <div class="mt-4 flex flex-wrap gap-2 justify-center">
+          <span class="px-2 py-1 rounded text-xs" style="background: rgba(26,107,74,0.1); color: #1a6b4a;">Nông sản</span>
+          <span class="px-2 py-1 rounded text-xs" style="background: rgba(26,107,74,0.1); color: #1a6b4a;">Thủ công</span>
+        </div>
+      </div>
+
+      <!-- Tem nhãn -->
+      <div class="service-card reveal rounded-2xl p-6 sm:p-8 text-center group cursor-pointer" style="background: linear-gradient(135deg, rgba(255,215,0,0.08), rgba(255,215,0,0.02)); border: 1px solid rgba(255,215,0,0.15);">
+        <div class="w-16 h-16 rounded-xl mx-auto mb-5 flex items-center justify-center transition-all duration-300 group-hover:scale-110" style="background: linear-gradient(135deg, #FFD700, #e6c200);">
+          <i data-lucide="tag" class="w-8 h-8" style="color: #2D2416;"></i>
+        </div>
+        <h3 class="font-heading font-bold text-xl mb-3" style="color: #2D2416;">Tem nhãn sản phẩm</h3>
+        <p class="text-sm leading-relaxed" style="color: #7A6F66;">Tem nhãn đẹp mắt, chuẩn quy cách, sẵn sàng in ấn và dán lên sản phẩm</p>
+        <div class="mt-4 w-full h-px" style="background: linear-gradient(90deg, transparent, rgba(255,215,0,0.3), transparent);"></div>
+        <div class="mt-4 flex flex-wrap gap-2 justify-center">
+          <span class="px-2 py-1 rounded text-xs" style="background: rgba(255,215,0,0.1); color: #655601;">In ấn</span>
+          <span class="px-2 py-1 rounded text-xs" style="background: rgba(255,215,0,0.1); color: #655601;">Quy cách</span>
+        </div>
+      </div>
+
+      <!-- Biển hiệu -->
+      <div class="service-card reveal rounded-2xl p-6 sm:p-8 text-center group cursor-pointer" style="background: linear-gradient(135deg, rgba(139,92,246,0.08), rgba(139,92,246,0.02)); border: 1px solid rgba(139,92,246,0.15);">
+        <div class="w-16 h-16 rounded-xl mx-auto mb-5 flex items-center justify-center transition-all duration-300 group-hover:scale-110" style="background: linear-gradient(135deg, #8B5CF6, #7c3aed);">
+          <i data-lucide="store" class="w-8 h-8" style="color: #F5F1ED;"></i>
+        </div>
+        <h3 class="font-heading font-bold text-xl mb-3" style="color: #2D2416;">Biển hiệu cửa hàng</h3>
+        <p class="text-sm leading-relaxed" style="color: #7A6F66;">Thiết kế biển bảng quảng cáo, biển hiệu cửa hàng bắt mắt, chuyên nghiệp</p>
+        <div class="mt-4 w-full h-px" style="background: linear-gradient(90deg, transparent, rgba(139,92,246,0.3), transparent);"></div>
+        <div class="mt-4 flex flex-wrap gap-2 justify-center">
+          <span class="px-2 py-1 rounded text-xs" style="background: rgba(139,92,246,0.1); color: #8B5CF6;">Ngoài trời</span>
+          <span class="px-2 py-1 rounded text-xs" style="background: rgba(139,92,246,0.1); color: #8B5CF6;">Trong nhà</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bonus: Digital channels -->
+    <div class="mt-12 reveal rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-center gap-6" style="background: linear-gradient(135deg, rgba(232,121,35,0.05), rgba(26,107,74,0.05)); border: 1px solid rgba(232,121,35,0.1);">
+      <div class="flex items-center gap-4 shrink-0">
+        <div class="w-12 h-12 rounded-lg flex items-center justify-center" style="background: rgba(232,121,35,0.15);">
+          <i data-lucide="smartphone" class="w-6 h-6" style="color: #E87923;"></i>
+        </div>
+        <div class="w-12 h-12 rounded-lg flex items-center justify-center" style="background: rgba(26,107,74,0.15);">
+          <i data-lucide="share-2" class="w-6 h-6" style="color: #1a6b4a;"></i>
+        </div>
+      </div>
+      <div>
+        <h3 class="font-heading font-bold text-lg mb-1" style="color: #2D2416;">+ Kênh bán hàng trực tuyến</h3>
+        <p class="text-sm" style="color: #7A6F66;">Thiết lập Fanpage, TikTok hoàn chỉnh — quản lý qua hệ thống Google Drive chuyên nghiệp</p>
+      </div>
+    </div>
+  </div>
+</section>
